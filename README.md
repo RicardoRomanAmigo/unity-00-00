@@ -1,5 +1,7 @@
 # 00:00
 
+![Gameplay](media/gameplay.gif)
+
 A noir time-loop puzzle game built in Unity using C#.  
 Players must solve interactive scenarios within a repeating time cycle.
 
@@ -34,6 +36,22 @@ Core mechanics:
 - Event-driven architecture
 - Custom state management
 - Object-oriented design principles
+
+---
+
+##  Screenshots
+
+![Cover](media/cover.png)
+
+<p float="left">
+  <img src="media/screenshot1.png" width="49%" />
+  <img src="media/screenshot2.png" width="49%" />
+</p>
+<p float="left">
+  <img src="media/screenshot3.png" width="49%" />
+  <img src="media/screenshot4.png" width="49%" />
+</p>
+
 
 ---
 
