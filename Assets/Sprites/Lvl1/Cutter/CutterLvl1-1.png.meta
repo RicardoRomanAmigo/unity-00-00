@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: f36636942a646ad4a99e09813a7dfce2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6981605654745359439
+    second: CutterLvl1-1_0
+  - first:
+      213: -5219723262927515306
+    second: CutterLvl1-1_1
+  - first:
+      213: -5814862061463619097
+    second: CutterLvl1-1_2
+  - first:
+      213: -6084002283986036939
+    second: CutterLvl1-1_3
+  - first:
+      213: 2461994871597342444
+    second: CutterLvl1-1_4
+  - first:
+      213: -7993003190786764147
+    second: CutterLvl1-1_5
+  - first:
+      213: -5660233777562638481
+    second: CutterLvl1-1_6
+  - first:
+      213: 531749633434926307
+    second: CutterLvl1-1_7
+  - first:
+      213: 7316970200519804253
+    second: CutterLvl1-1_8
+  - first:
+      213: -2233601370622040004
+    second: CutterLvl1-1_9
+  - first:
+      213: -2539981490440792292
+    second: CutterLvl1-1_10
+  - first:
+      213: 2980196348564797975
+    second: CutterLvl1-1_11
+  - first:
+      213: -2683118940759509760
+    second: CutterLvl1-1_12
+  - first:
+      213: 1941114043478323023
+    second: CutterLvl1-1_13
+  - first:
+      213: -4313911624746832122
+    second: CutterLvl1-1_14
+  - first:
+      213: 2265482357603809522
+    second: CutterLvl1-1_15
+  - first:
+      213: 2982111672672907754
+    second: CutterLvl1-1_16
+  - first:
+      213: -3876559037617464994
+    second: CutterLvl1-1_17
+  - first:
+      213: 8923366696592613097
+    second: CutterLvl1-1_18
+  - first:
+      213: -3417725547859787508
+    second: CutterLvl1-1_19
+  - first:
+      213: 6875339426727959532
+    second: CutterLvl1-1_20
+  - first:
+      213: 2588895008020314115
+    second: CutterLvl1-1_21
+  - first:
+      213: -7895234884401543601
+    second: CutterLvl1-1_22
+  - first:
+      213: 2102254749028150019
+    second: CutterLvl1-1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CutterLvl1-1_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 190
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb5b0ba5aa5c1f90800000000000000
+      internalID: -6981605654745359439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 198
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651dc5ff851df87b0800000000000000
+      internalID: -5219723262927515306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 193
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9b09873c57d4fa0800000000000000
+      internalID: -5814862061463619097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537d85a3828419ba0800000000000000
+      internalID: -6084002283986036939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 126
+        width: 365
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee9460aa43ca2220800000000000000
+      internalID: 2461994871597342444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 179
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82579c52f5231190800000000000000
+      internalID: -7993003190786764147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_6
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 184
+        width: 36
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6726b65e5fc271b0800000000000000
+      internalID: -5660233777562638481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_7
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 166
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec355a6977216700800000000000000
+      internalID: 531749633434926307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 154
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d550a1261a91b8560800000000000000
+      internalID: 7316970200519804253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 144
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c386f363367a001e0800000000000000
+      internalID: -2233601370622040004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_10
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 133
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c179536ba4c20ccd0800000000000000
+      internalID: -2539981490440792292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 127
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71afe1d0ac8cb5920800000000000000
+      internalID: 2980196348564797975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 123
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00538e50a85a3cad0800000000000000
+      internalID: -2683118940759509760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_13
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 77
+        width: 91
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f2c0620f830fa10800000000000000
+      internalID: 1941114043478323023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_14
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 124
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f698ebb38e124c0800000000000000
+      internalID: -4313911624746832122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 112
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8b3e1833c907f10800000000000000
+      internalID: 2265482357603809522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_16
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1f63234c6926920800000000000000
+      internalID: 2982111672672907754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_17
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 45
+        width: 58
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e591bfb1812b33ac0800000000000000
+      internalID: -3876559037617464994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_18
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 60
+        width: 65
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee14f68bba26db70800000000000000
+      internalID: 8923366696592613097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_19
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 35
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c014a0cd8bcc190d0800000000000000
+      internalID: -3417725547859787508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_20
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 22
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb9b5018cc1a6f50800000000000000
+      internalID: 6875339426727959532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_21
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 31
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30835d11b4a9de320800000000000000
+      internalID: 2588895008020314115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_22
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 28
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4649f014bd7e6290800000000000000
+      internalID: -7895234884401543601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CutterLvl1-1_23
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 24
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b63375e85bc2d10800000000000000
+      internalID: 2102254749028150019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CutterLvl1-1_0: -6981605654745359439
+      CutterLvl1-1_1: -5219723262927515306
+      CutterLvl1-1_10: -2539981490440792292
+      CutterLvl1-1_11: 2980196348564797975
+      CutterLvl1-1_12: -2683118940759509760
+      CutterLvl1-1_13: 1941114043478323023
+      CutterLvl1-1_14: -4313911624746832122
+      CutterLvl1-1_15: 2265482357603809522
+      CutterLvl1-1_16: 2982111672672907754
+      CutterLvl1-1_17: -3876559037617464994
+      CutterLvl1-1_18: 8923366696592613097
+      CutterLvl1-1_19: -3417725547859787508
+      CutterLvl1-1_2: -5814862061463619097
+      CutterLvl1-1_20: 6875339426727959532
+      CutterLvl1-1_21: 2588895008020314115
+      CutterLvl1-1_22: -7895234884401543601
+      CutterLvl1-1_23: 2102254749028150019
+      CutterLvl1-1_3: -6084002283986036939
+      CutterLvl1-1_4: 2461994871597342444
+      CutterLvl1-1_5: -7993003190786764147
+      CutterLvl1-1_6: -5660233777562638481
+      CutterLvl1-1_7: 531749633434926307
+      CutterLvl1-1_8: 7316970200519804253
+      CutterLvl1-1_9: -2233601370622040004
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

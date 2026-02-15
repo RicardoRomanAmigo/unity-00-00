@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e185c0a71ba9c4c41b3ad3c435e89378, type: 3}
+  m_Name: LevelData1_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 3
+  levelName: Lvl1_3
+  backgroundMusic: {fileID: 8300000, guid: 6275e3213bf0ad44991485f3e053ede5, type: 3}
+  descriptionVoice: {fileID: 8300000, guid: 6a78730e91b853b4591cc4b53b02c3a6, type: 3}
+  clueVoice: {fileID: 8300000, guid: 54cbc26ee6a7280478c0c50f2d64e724, type: 3}
+  badGuyVoice: {fileID: 8300000, guid: a35e634a83b0e954bb7b6fee2f645e49, type: 3}
+  victorySound: {fileID: 0}
+  victorySectionMusic: {fileID: 8300000, guid: e264f796d68b8bb49aa4aa9d48cf35ff, type: 3}
+  defuseBombSound: {fileID: 0}
+  startTimer: {fileID: 0}
+  cutterCut: {fileID: 0}
+  mistakeBeep: {fileID: 0}
+  officeMusic: {fileID: 8300000, guid: 5a7b65d927b3e2f4a83807e6dd2c1d93, type: 3}
+  bombPrefab: {fileID: 3049689133883936727, guid: 9809ac08c4cc8cc4498c2d8df403850d, type: 3}
+  zapCut: {fileID: 0}
+  beep: {fileID: 0}
+  cutterPref: {fileID: 2617722143501491450, guid: f9dcaeb924308f641b7a4d20df4e7a2c, type: 3}
+  cutterShadowPref: {fileID: 3244832594510377851, guid: 6c2183e23ab5e7942a9ae4a29435c336, type: 3}
+  clientInPerson: 0
+  clientGO: {fileID: 5212753913405549256, guid: c820bb5115184644795983586599d057, type: 3}
+  levelOfficeClientText:
+  - "\u201CDetective, we\u2019ve got another situation.\nA new device has just been
+    reported.\nSame signature as before\u2026 but the setup doesn\u2019t match any
+    previous case.\u201D"
+  - "\u201CWe\u2019re still analyzing the scene, but something\u2019s off.\nThe wiring
+    is denser, more aggressive.\nWhoever built this wanted to slow you down.\u201D"
+  - "\u201CListen carefully.\nThis one isn\u2019t meant to be solved quickly.\nTake
+    your time\u2014but not too much.\nWe\u2019re counting on you.\u201D"
+  levelOfficeClientAudios:
+  - {fileID: 8300000, guid: 517434968b9657c45a6a2f7553a154d6, type: 3}
+  - {fileID: 8300000, guid: 3ad27d26856dba446a46218f6e8c744a, type: 3}
+  - {fileID: 8300000, guid: a4ab80e54a415c743a380775fc537c32, type: 3}
+  levelOfficePlayerText:
+  - Right!
+  - Mmm....
+  - Don't worry!
+  levelIntroductionText: "\u201CAh\u2026 you made it.\nI was hoping you would.\nGo
+    on, take a closer look\u2014does it feel different this time?\nI stayed. I wanted
+    to see your face when you realize it\u2019s not so simple anymore.\nLaughable,
+    really.\nBut don\u2019t worry\u2026 I\u2019ll even give you a hint.\nLet\u2019s
+    see how long that confidence lasts.\u201D"
+  levelClueText: '"Begin where heat is strongest and instincts act first.
+
+    What
+    follows calms the rush, steady and deep.
+
+    Life comes next, but only after
+    balance is restored.
+
+    Light breaks through briefly, never staying too long.
+
+    Purity
+    must pass before darkness dares to appear.
+
+    The void should never touch the
+    beginning.
+
+    A spark caught between extremes refuses to lead or finish.
+
+    Royalty
+    watches from near the center.
+
+    The coldest echo waits until everything else
+    has spoken"'
+  levelBadGuyText: "\u201CNo\u2014NO!\nThat\u2019s not possible!\nYou weren\u2019t
+    supposed to understand it!\nI planned every second\u2026 every wire\u2026 every
+    mistake!\nThis ends nothing! Do you hear me? Nothing!\nYou think you\u2019ve
+    won\u2014but you\u2019ve only proven how fragile it all is!\nThis isn\u2019t
+    over\u2026 it can\u2019t be!\u201D"
+  cutSequence: 000000000100000002000000030000000400000005000000060000000700000008000000
+  timeLimitInSeconds: 120
+  difficultyTag: Medium
+  allowedMistakes: 4
+  stepIds:
+  - ShowInfoCharGO
+  - OpenBubble
+  - IntroAction
+  - ClueAction
+  - StartGame
+  isLastLevelSection: 1
+  isLastLevel: 1

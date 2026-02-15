@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e185c0a71ba9c4c41b3ad3c435e89378, type: 3}
+  m_Name: LevelData
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  levelName: Level1
+  backgroundMusic: {fileID: 8300000, guid: 14af4e823417c834d86ac82e39887a3b, type: 3}
+  descriptionVoice: {fileID: 8300000, guid: 46f6a0ebf370e9648aa68e5d6724fede, type: 3}
+  clueVoice: {fileID: 8300000, guid: 3939f6aa569fcb546a7fdb87f28085a9, type: 3}
+  badGuyVoice: {fileID: 8300000, guid: 04dadb25d24cb8c4e8633b99e4a72b70, type: 3}
+  victorySound: {fileID: 0}
+  victorySectionMusic: {fileID: 8300000, guid: e264f796d68b8bb49aa4aa9d48cf35ff, type: 3}
+  defuseBombSound: {fileID: 0}
+  startTimer: {fileID: 0}
+  cutterCut: {fileID: 0}
+  mistakeBeep: {fileID: 0}
+  officeMusic: {fileID: 8300000, guid: 5a7b65d927b3e2f4a83807e6dd2c1d93, type: 3}
+  bombPrefab: {fileID: 1024467476978591533, guid: 52989da16d6b1dd458eb4ba7f3f9d7d8, type: 3}
+  zapCut: {fileID: 0}
+  beep: {fileID: 0}
+  cutterPref: {fileID: 2617722143501491450, guid: f9dcaeb924308f641b7a4d20df4e7a2c, type: 3}
+  cutterShadowPref: {fileID: 3244832594510377851, guid: 6c2183e23ab5e7942a9ae4a29435c336, type: 3}
+  clientInPerson: 1
+  clientGO: {fileID: 5212753913405549256, guid: c820bb5115184644795983586599d057, type: 3}
+  levelOfficeClientText:
+  - "\u201CDetective, I\u2019m Sergeant Holloway. I\u2019m here because we\u2019re
+    dealing with a very delicate situation.\u201D"
+  - "\u201CIt appears there\u2019s a criminal loose in the city, someone intent on
+    blowing the place to pieces. They\u2019ve been planting bombs all over, and we
+    don\u2019t know how many more there might be.\u201D"
+  - "\u201CMy team has never seen devices like these. We need an expert. Can we count
+    on you? The city needs you.\u201D"
+  levelOfficeClientAudios:
+  - {fileID: 8300000, guid: 4b1d1202ec32ff04ebd3729220905f13, type: 3}
+  - {fileID: 8300000, guid: 90582079211040a48b560df7cab4237a, type: 3}
+  - {fileID: 8300000, guid: 433a5b16ec288e949a2bfc4e2c3c2677, type: 3}
+  levelOfficePlayerText:
+  - ???
+  - I see...
+  - Ok!
+  levelIntroductionText: "\u201CWe\u2019re out of time. There\u2019s a bomb in the
+    room and you\u2019re the only one who can stop it. Follow the instructions, interpret
+    the clues, and cut the wires in the exact order. Do it fast\u2026 or there won\u2019t
+    be a second chance.\u201D"
+  levelClueText: "\u201CThe first cable to go is the only one that doesn\u2019t share
+    a single letter with the word SURE.\nThe next must be the brightest of them all.\nAfter
+    that, cut the one that stands between fire and sky.\nLeave the calmest color
+    for last.\u201D"
+  levelBadGuyText: "\u201CYou defused my toy. Interesting. Let\u2019s see how steady
+    your hands remain in the trials ahead.\u201D"
+  cutSequence: 05000000030000000200000004000000
+  timeLimitInSeconds: 60
+  difficultyTag: Easy
+  allowedMistakes: 3
+  stepIds:
+  - ShowInfoCharGO
+  - OpenBubble
+  - IntroAction
+  - ClueAction
+  - StartGame
+  isLastLevelSection: 0
+  isLastLevel: 0

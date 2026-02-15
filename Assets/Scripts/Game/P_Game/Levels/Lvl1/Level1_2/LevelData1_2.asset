@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e185c0a71ba9c4c41b3ad3c435e89378, type: 3}
+  m_Name: LevelData1_2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 2
+  levelName: LevelData1_2
+  backgroundMusic: {fileID: 8300000, guid: 9ebbf24159deef9449dc980ccb291278, type: 3}
+  descriptionVoice: {fileID: 8300000, guid: f55876fb1da776747a292ca478661eda, type: 3}
+  clueVoice: {fileID: 8300000, guid: a9e2fb8deec57524a875a0451ab3189d, type: 3}
+  badGuyVoice: {fileID: 8300000, guid: 9ef88ddee3080be4ca820643311e4568, type: 3}
+  victorySound: {fileID: 0}
+  victorySectionMusic: {fileID: 8300000, guid: e264f796d68b8bb49aa4aa9d48cf35ff, type: 3}
+  defuseBombSound: {fileID: 0}
+  startTimer: {fileID: 0}
+  cutterCut: {fileID: 0}
+  mistakeBeep: {fileID: 0}
+  officeMusic: {fileID: 8300000, guid: 5a7b65d927b3e2f4a83807e6dd2c1d93, type: 3}
+  bombPrefab: {fileID: 5330748332110780483, guid: e8155376a7752dd4782342130970a0f9, type: 3}
+  zapCut: {fileID: 0}
+  beep: {fileID: 0}
+  cutterPref: {fileID: 2617722143501491450, guid: f9dcaeb924308f641b7a4d20df4e7a2c, type: 3}
+  cutterShadowPref: {fileID: 3244832594510377851, guid: 6c2183e23ab5e7942a9ae4a29435c336, type: 3}
+  clientInPerson: 0
+  clientGO: {fileID: 0}
+  levelOfficeClientText:
+  - Detective, this is Officer Daniels. Are you there?
+  - "We think we\u2019ve found another device. It looks like the work of the same
+    suspect, but we\u2019re not certain yet, and we need your expertise."
+  - "\u201CCan you come to the scene right away?\u201D"
+  levelOfficeClientAudios:
+  - {fileID: 8300000, guid: 629052a9cf6cde14cb87b5d29f980537, type: 3}
+  - {fileID: 8300000, guid: b0261b828cb442a4084afcd497e4ae8b, type: 3}
+  - {fileID: 8300000, guid: d05c88f5103f41645a6dedc6dc1c2b39, type: 3}
+  levelOfficePlayerText:
+  - ???
+  - I see...
+  - On my way!
+  levelIntroductionText: "\u201CDetective, we\u2019ve got another device.\nAnd\u2026
+    this one looks trickier.\nThe wiring\u2019s different, the patterns don\u2019t
+    match the last bomb.\nBe careful\u2014whatever he\u2019s planning, he\u2019s
+    stepping up his game.\u201D"
+  levelClueText: "\u201CHe likes to open with the quiet colors,\nthe ones that look
+    royal or burnt,\nbefore slipping into complete darkness.\nOnly after the shadow
+    comes the calm of the sea,\nfollowed by the spark of daylight\u2026\nand he always
+    saves the rage of fire for last.\u201D"
+  levelBadGuyText: "\u201CYou\u2019re starting to annoy me\u2026\nFine, enjoy your
+    victory.\nBut don\u2019t forget\u2014every time you win, I make the next one
+    harder.\u201D"
+  cutSequence: 070000000600000005000000010000000300000000000000
+  timeLimitInSeconds: 80
+  difficultyTag: Easy
+  allowedMistakes: 2
+  stepIds:
+  - ShowInfoCharGO
+  - OpenBubble
+  - IntroAction
+  - ClueAction
+  - StartGame
+  isLastLevelSection: 0
+  isLastLevel: 0
